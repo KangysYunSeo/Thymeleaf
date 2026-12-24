@@ -1,7 +1,6 @@
 package com.example.thymeleaf.controller;
 
 import com.example.thymeleaf.model.Member;
-import com.example.thymeleaf.model.Member;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
@@ -21,5 +20,12 @@ public class ExpressionController {
     public String getMember(Model model) {
         model.addAttribute("member", members.getFirst());
         return "expression/object";
+    }
+
+    @GetMapping("/condition")
+    public String getCondition(Model model) {
+        model.addAttribute("showWelcome", true);
+        model.addAttribute("showDescription", true);
+        return "expression/condition";
     }
 }
