@@ -7,7 +7,7 @@ import org.springframework.web.bind.annotation.GetMapping;
 @Controller
 public class MessageController {
 
-    @GetMapping("/message")
+    @GetMapping("/message/basic")
     public String message() {
         return "message/message-basic";
     }
